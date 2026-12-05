@@ -20,16 +20,19 @@ win_delay = 1
 [cursors.all-scroll]
 png = 'all-scroll.png'
 win_name = 'Move'
+win_sizes = ['32:64', '48:96', '64:128', '96:192', '128:256']
 
 [cursors.bd_double_arrow]
 png = 'bd_double_arrow.png'
 x_hotspot = 127
 y_hotspot = 124
 win_name = 'Dgn1'
+win_sizes = ['32:64', '48:96', '64:128', '96:192', '128:256']
 
 [cursors.cross]
 png = 'cross.png'
 win_name = 'Cross'
+win_sizes = ['32:64', '48:96', '64:128', '96:192', '128:256']
 
 [cursors.dnd_no_drop]
 png = 'dnd_no_drop.png'
@@ -40,6 +43,7 @@ png = 'fd_double_arrow.png'
 x_hotspot = 126
 y_hotspot = 125
 win_name = 'Dgn2'
+win_sizes = ['32:64', '48:96', '64:128', '96:192', '128:256']
 
 [cursors.hand1]
 png = 'hand1.png'
@@ -95,12 +99,14 @@ png = 'sb_h_double_arrow.png'
 x_hotspot = 127
 y_hotspot = 125
 win_name = 'Horz'
+win_sizes = ['32:64', '48:96', '64:128', '96:192', '128:256']
 
 [cursors.sb_v_double_arrow]
 png = 'sb_v_double_arrow.png'
 x_hotspot = 126
 y_hotspot = 125
 win_name = 'Vert'
+win_sizes = ['32:64', '48:96', '64:128', '96:192', '128:256']
 
 [cursors.wait]
 png = 'wait-*.png'
@@ -110,6 +116,7 @@ win_name = 'Busy'
 [cursors.xterm]
 png = 'xterm.png'
 win_name = 'Text'
+win_sizes = ['32:64', '48:96', '64:128', '96:192', '128:256']
 
 [cursors.zoom-in]
 png = 'zoom-in.png'

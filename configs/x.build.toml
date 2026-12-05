@@ -19,6 +19,22 @@ x11_delay = 10
 png = 'all-scroll.png'
 x11_name = 'all-scroll'
 x11_symlinks = ["fleur", "size_all"]
+x11_sizes = [
+  '16:32',
+  '20:40',
+  '22:44',
+  '24:48',
+  '28:56',
+  '32:64',
+  '40:80',
+  '48:96',
+  '56:112',
+  '64:128',
+  '72:144',
+  '80:160',
+  '88:176',
+  '96:192',
+]
 
 [cursors.bd_double_arrow]
 png = 'bd_double_arrow.png'
@@ -32,6 +48,22 @@ x11_symlinks = [
   "nwse-resize",
   "size_fdiag",
   "se-resize",
+]
+x11_sizes = [
+  '16:32',
+  '20:40',
+  '22:44',
+  '24:48',
+  '28:56',
+  '32:64',
+  '40:80',
+  '48:96',
+  '56:112',
+  '64:128',
+  '72:144',
+  '80:160',
+  '88:176',
+  '96:192',
 ]
 
 [cursors.bottom_left_corner]
@@ -62,6 +94,22 @@ x11_name = 'center_ptr'
 png = 'col-resize.png'
 x11_name = 'col-resize'
 x11_symlinks = ["split_h"]
+x11_sizes = [
+  '16:32',
+  '20:40',
+  '22:44',
+  '24:48',
+  '28:56',
+  '32:64',
+  '40:80',
+  '48:96',
+  '56:112',
+  '64:128',
+  '72:144',
+  '80:160',
+  '88:176',
+  '96:192',
+]
 
 [cursors.color-picker]
 png = 'color-picker.png'
@@ -92,6 +140,22 @@ png = 'cross.png'
 x11_name = 'cross'
 win_name = 'Cross'
 x11_symlinks = ["cross_reverse", "diamond_cross", "tcross", "crosshair"]
+x11_sizes = [
+  '16:32',
+  '20:40',
+  '22:44',
+  '24:48',
+  '28:56',
+  '32:64',
+  '40:80',
+  '48:96',
+  '56:112',
+  '64:128',
+  '72:144',
+  '80:160',
+  '88:176',
+  '96:192',
+]
 
 [cursors.crossed_circle]
 png = 'crossed_circle.png'
@@ -128,6 +192,22 @@ x11_symlinks = [
   "nesw-resize",
   "sw-resize",
   "size_bdiag",
+]
+x11_sizes = [
+  '16:32',
+  '20:40',
+  '22:44',
+  '24:48',
+  '28:56',
+  '32:64',
+  '40:80',
+  '48:96',
+  '56:112',
+  '64:128',
+  '72:144',
+  '80:160',
+  '88:176',
+  '96:192',
 ]
 
 [cursors.hand1]
@@ -257,6 +337,22 @@ x11_name = 'right_side'
 png = 'row-resize.png'
 x11_name = 'row-resize'
 x11_symlinks = ["split_v"]
+x11_sizes = [
+  '16:32',
+  '20:40',
+  '22:44',
+  '24:48',
+  '28:56',
+  '32:64',
+  '40:80',
+  '48:96',
+  '56:112',
+  '64:128',
+  '72:144',
+  '80:160',
+  '88:176',
+  '96:192',
+]
 
 [cursors.sb_down_arrow]
 png = 'sb_down_arrow.png'
@@ -280,6 +376,22 @@ x11_symlinks = [
   "size-hor",
   "size_hor",
   "w-resize",
+]
+x11_sizes = [
+  '16:32',
+  '20:40',
+  '22:44',
+  '24:48',
+  '28:56',
+  '32:64',
+  '40:80',
+  '48:96',
+  '56:112',
+  '64:128',
+  '72:144',
+  '80:160',
+  '88:176',
+  '96:192',
 ]
 
 [cursors.sb_left_arrow]
@@ -320,6 +432,22 @@ x11_symlinks = [
   "s-resize",
   "v_double_arrow",
 ]
+x11_sizes = [
+  '16:32',
+  '20:40',
+  '22:44',
+  '24:48',
+  '28:56',
+  '32:64',
+  '40:80',
+  '48:96',
+  '56:112',
+  '64:128',
+  '72:144',
+  '80:160',
+  '88:176',
+  '96:192',
+]
 
 [cursors.top_left_corner]
 png = 'top_left_corner.png'
@@ -342,6 +470,22 @@ x11_name = 'top_side'
 [cursors.vertical-text]
 png = 'vertical-text.png'
 x11_name = 'vertical-text'
+x11_sizes = [
+  '16:32',
+  '20:40',
+  '22:44',
+  '24:48',
+  '28:56',
+  '32:64',
+  '40:80',
+  '48:96',
+  '56:112',
+  '64:128',
+  '72:144',
+  '80:160',
+  '88:176',
+  '96:192',
+]
 
 [cursors.wait]
 png = 'wait-*.png'
@@ -363,6 +507,22 @@ png = 'xterm.png'
 x11_name = 'xterm'
 win_name = 'IBeam'
 x11_symlinks = ["ibeam", "text"]
+x11_sizes = [
+  '16:32',
+  '20:40',
+  '22:44',
+  '24:48',
+  '28:56',
+  '32:64',
+  '40:80',
+  '48:96',
+  '56:112',
+  '64:128',
+  '72:144',
+  '80:160',
+  '88:176',
+  '96:192',
+]
 
 [cursors.zoom-in]
 png = 'zoom-in.png'
