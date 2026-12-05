@@ -1,5 +1,17 @@
 # BreezeX Cursor
 
+> [!IMPORTANT]
+> This fork of [ful1e5/BreezeX_Cursor](https://github.com/ful1e5/BreezeX_Cursor)
+> is meant to address the sizing and pixel alignment of some cursors, mainly the
+> ones centered on the hotspot. It uses a
+> [patched clickgen](https://github.com/walldmtd/clickgen) (to-be-merged into upstream) to properly handle
+> canvas resizing.
+>
+> | Original (24px) | Patched (24px) |
+> | --------------- | -------------- |
+> | <img width="256" height="256" alt="original" src="https://github.com/user-attachments/assets/454c8dce-2af8-41e2-908c-e3091554b51a" /> | <img width="256" height="256" alt="patched" src="https://github.com/user-attachments/assets/90c63a1d-8492-40b5-a0b7-3e7e5a6e198c" /> |
+
+
 Extended KDE cursor, Highly inspired on **KDE Breeze** for `Windows` and `Linux` with _HiDPi Support_ .
 
 #### Extended!?
