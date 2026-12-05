@@ -10,7 +10,9 @@
 > | Original (24px) | Patched (24px) |
 > | --------------- | -------------- |
 > | <img width="256" height="256" alt="original" src="https://github.com/user-attachments/assets/454c8dce-2af8-41e2-908c-e3091554b51a" /> | <img width="256" height="256" alt="patched" src="https://github.com/user-attachments/assets/90c63a1d-8492-40b5-a0b7-3e7e5a6e198c" /> |
-
+>
+> On Arch, this version can be installed via `breezex-cursor-theme-proportional`
+> on the AUR. Otherwise, grab a [release](https://github.com/walldmtd/BreezeX_Cursor/releases).
 
 Extended KDE cursor, Highly inspired on **KDE Breeze** for `Windows` and `Linux` with _HiDPi Support_ .
 
